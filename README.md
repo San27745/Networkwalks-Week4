@@ -47,27 +47,27 @@ The practical activities helped me understand common security risks and the impo
 ## 📸 Practical Screenshots
 
 ### 1. Hospital Patient Portal
-![Patient Portal](./images/patient.png)
+![Patient Portal](./images/patient.jpeg)
 
 ### 2. Pathology Reports
-![Pathology Report](./images/patient-report.png)
+![Pathology Report](./images/patient-report.jpeg)
 
 ### 3. Patient Report Listing
-![Patient Reports 1](./images/report1.png)
+![Patient Reports 1](./images/report1.jpeg)
 
-![Patient Reports 2](./images/report2.png)
+![Patient Reports 2](./images/report2.jpeg)
 
-![Patient Reports 3](./images/report3.png)
+![Patient Reports 3](./images/report3.jpeg)
 
 ### 4. Database Backup Analysis
-![Shareholders Database](./images/shareholders.png)
+![Shareholders Database](./images/shareholders.jpeg)
 
-![Staff Database](./images/staff.png)
+![Staff Database](./images/staff.jpeg)
 
 ### 5. Dictionary Attack Demonstration
-![Dictionary Attack - 123456](./images/1.png)
+![Dictionary Attack - 123456](./images/1.jpeg)
 
-![Dictionary Attack - Password](./images/2.png)
+![Dictionary Attack - Password](./images/2.jpeg)
 
 
 Screenshots are included in this repository as evidence of the practical activities performed.
