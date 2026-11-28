@@ -50,7 +50,7 @@ The practical activities helped me understand common security risks and the impo
 ![Patient Portal](patient.jpeg)
 
 ### 2. Pathology Reports
-![Pathology Report](patient-report.jpeg)
+![Pathology Report](patient report.jpeg)
 
 ### 3. Patient Report Listing
 ![Patient Reports 1](report1.jpeg)
